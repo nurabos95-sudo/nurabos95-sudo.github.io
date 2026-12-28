@@ -136,3 +136,9 @@ für Wortpoker mit einem Bildgenerator (ChatGPT) erstellt. Knöpfe, Paneele, Spi
 im Code gezeichnet (CSS/SVG in src/Wortpoker.jsx).
 
 Landkarten der Wortreise: Länderumrisse aus Natural Earth (1:50m, naturalearthdata.com), gemeinfrei (Public Domain).
+
+6) Musik
+--------
+Die Gitarrenstücke (audio/g-*.ogg) stammen aus „Acoustic Guitar“ von Ovani Sound (Ultimate Soundtrack Suite), gekauft;
+Nutzung in Videospielen erlaubt, keine Namensnennung nötig, keine Weitergabe als einzelne Musikstücke.
+Die übrige Musik wurde eigens für Wortpoker erzeugt.
