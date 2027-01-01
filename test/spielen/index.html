@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
     <meta name="theme-color" content="#4B36D0" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <meta name="color-scheme" content="dark" />
     <title>Wortpoker</title>
     <link rel="preload" href="fonts/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin />
@@ -20,9 +22,21 @@
       } catch (e) {} })();
     </script>
     <style>*,:before,:after{box-sizing:border-box}html,body{color:#fff;overscroll-behavior:none;background:#4b36d0;margin:0;padding:0}body{-webkit-tap-highlight-color:transparent;-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%}button{touch-action:manipulation;font-family:inherit}#root{min-height:100dvh}</style>
-    <script type="module" crossorigin src="./assets/index-DkWr3VdE.js"></script>
+    <script type="module" crossorigin src="./assets/index-DfsfOorL.js"></script>
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      // A066c: zu altes Android-WebView (vor Version 88) → freundlicher Hinweis statt weißem oder verrutschtem Bild. Absichtlich altes JavaScript.
+      (function () {
+        var ok = false; try { ok = !!(window.CSS && CSS.supports && CSS.supports("selector(:where(a))")); } catch (e) {}
+        if (ok) return;
+        var T = { de: "Bitte aktualisiere „Android System WebView“ im Play Store. Danach läuft Wortpoker.", en: "Please update “Android System WebView” in the Play Store. Then Wordpoker will run.",
+          es: "Actualiza «Android System WebView» en Play Store. Después Wordpoker funcionará.", fr: "Mets à jour « Android System WebView » dans le Play Store. Ensuite Wordpoker fonctionnera.", pt: "Atualize o “Android System WebView” na Play Store. Depois o Wordpoker vai funcionar." };
+        var l = String(navigator.language || "en").toLowerCase().slice(0, 2), d = document.createElement("div");
+        d.id = "altes-webview"; d.style.cssText = "position:fixed;top:0;left:0;right:0;bottom:0;z-index:999999;background:#4B36D0;color:#fff;font:bold 20px sans-serif;line-height:1.5;text-align:center;padding:30% 24px 0";
+        d.textContent = T[l] || T.en; document.body.appendChild(d);
+      })();
+    </script>
   </body>
 </html>
