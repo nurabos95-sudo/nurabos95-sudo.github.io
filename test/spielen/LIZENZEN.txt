@@ -142,3 +142,15 @@ Landkarten der Wortreise: Länderumrisse aus Natural Earth (1:50m, naturalearthd
 Die Gitarrenstücke (audio/g-*.ogg) stammen aus „Acoustic Guitar“ von Ovani Sound (Ultimate Soundtrack Suite), gekauft;
 Nutzung in Videospielen erlaubt, keine Namensnennung nötig, keine Weitergabe als einzelne Musikstücke.
 Die übrige Musik wurde eigens für Wortpoker erzeugt.
+
+7) Spielklänge und Ortsklänge (public/audio/frei, public/audio/kauf)
+--------------------------------------------------------------------
+Frei (CC0, gemeinfrei; auch in der Web-Fassung):
+  • „Nature Essentials“ von NOX SOUND: Ortsklänge Garten, Wald, Bach, Schnee, Nacht, Kamin.
+  • Kenney (kenney.nl): „Music Jingles“ (gezupfter Siegklang), „Impact Sounds“ (Bauen am Haus).
+Gekauft bzw. lizenziert (nur fest in die App eingebaut, keine Weitergabe einzelner Dateien; nicht in der Web-Fassung):
+  • „Card and Board Games SFX and Music“ (Game Audio Collection, Humble): Steine, Knöpfe, Münzen, Belohnung.
+  • Fusehive „RPG Role Playing Game Sound Effects Library“ (GameDev Market): Truhe, Karte, Münzbeutel.
+  • Fusehive „Sports Bundle“: Küste und Hafen.
+  • Sound Ideas / AudioHero: Markt, Wüste, Dschungel, Unterwasser.
+  • „44 Sound Effects Asset Pack“ (Centre of Professionals; künstlich erzeugt): Punktezählen, Sterne, Albumblättern, Möwe.
